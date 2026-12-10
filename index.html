@@ -4,42 +4,104 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="author" content="Katherine D'Amata, Gabrielle Michaud, and Daisy Nana Agyiriba Dadson">
-        <meta name="description" content="DCART 484 Final Project for Vytautas">
-        <title>Birding Vest</title>
+        <meta name="description" content="Lostless: a custom birding vest for Vytautas, with braille and sighted messaging, sumac-dyed canvas, and hand-embroidered milkweed and monarch motifs. DCART 484 final project.">
+        <title>Lostless Birding Vest</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
         <style>
-            body {
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                flex-direction: column;
-                background-color: #fff;
-                padding: 4rem 5%;
-                margin: 0;
-                font-family: 'Atkinson Hyperlegible', sans-serif;
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
             }
-            img {
+            body {
+                margin: 0;
+                padding: 4rem 5%;
+                background-color: #fff;
+                color: #1a1a1a;
+                font-family: 'Atkinson Hyperlegible', sans-serif;
+                font-size: 1.125rem;
+            }
+            main {
                 width: 100%;
                 max-width: 40rem;
-                height: auto;
+                margin: 0 auto;
             }
             h1 {
-                font-size: 2.5rem;
+                font-size: clamp(2.75rem, 10vw, 3.5rem);
+                font-family: 'Atkinson Hyperlegible Mono', monospace;
                 font-weight: 400;
+                line-height: 1.1;
                 margin: 0 0 2rem;
+                text-align: center;
             }
-            p {
-                max-width: 40rem;
+            figure {
+                margin: 0 0 1rem;
+            }
+            img {
+                display: block;
+                width: 100%;
+                height: auto;
+            }
+            .photo-note {
+                margin: 0.5rem 0 2rem 0;
+                font-size: 0.875rem;
+                color: #555;
+                text-align: center;
+            }
+            .description p {
                 line-height: 1.6;
-                margin-top: 1.5rem;
+                margin: 1.5rem 0 0;
+            }
+            .credits {
+                margin-top: 2.5rem;
+                text-align: left;
+            }
+            .credits p {
+                margin: 0 0 1.25rem;
+                font-weight: 700;
+                line-height: 1.5;
+            }
+            .credits p:last-child {
+                margin-bottom: 0;
             }
         </style>
     </head>
     <body>
-        <h1>Vytautas' Birding Vest</h1>
-        <img src="Images/IMG_8186.jpeg" alt="Handmade birding vest with four front pockets, laid flat on a table during construction.">
-        <p>We created this birding vest for Vytautas who spends a lot of time in the field recording birdsongs. The vest is custom made to fit his body, and the pockets are specifically designed to hold his recording equipment. We also sewed a pouch for his white cane that clips to the side of the vest using a metal s-carabiner. The fabric is a durable cotton canvas dyed from local sumac berries.</p>
+        <main>
+            <header>
+                <h1>Lostless</h1>
+            </header>
+
+            <figure>
+                <img src="Images/PC070006.jpg" alt="Front view of Vytautas wearing the birding vest indoors, highlighting the accordion pockets, braille, and sumac embroidery.">
+            </figure>
+            <figure>
+                <img src="Images/PC070023.jpg" alt="Close-up of the vest showing the white cane pouch secured to the side of the vest using a metal S-carabiner.">
+            </figure>
+            <figure>
+                <img src="Images/PC070014.jpg" alt="Back view of Vytautas wearing the birding vest indoors, highlighting the larger sighted text, monarch butterfly, and milkweed embroidery.">
+            </figure>
+
+            <p class="photo-note">All photos were taken and published with Vytautas’ permission.</p>
+
+            <section class="description">
+                <p>
+                    Vytautas spends much of his time in the field recording birdsong, so we designed this birding vest around the way he works. It's tailored to his body and fitted with accordion pockets built to hold his recording equipment. A pouch for his white cane sits at the side and secures with a metal S-carabiner. The durable cotton canvas is dyed with locally foraged sumac berries.
+                </p>
+                <p>
+                    When outdoors, Vytautas is often asked whether he is lost or needs help finding his way. He appreciates the kindness, but the repetition wears on him. As he puts it, if anyone is lost, it’s society. He wanted a message that invites people to slow down and pay attention to the world around them: “I’m not lost, I’m just observing. So should you.” The message appears in both sighted text and braille, the latter formed with tiny rivet studs.
+                </p>
+                <p>
+                    Through our conversations, we added a hand-embroidered sumac logo that nods to the dye source, along with embroidered milkweed and monarch motifs. Together they highlight the importance of preserving milkweed, the only food source monarch caterpillars can eat, and point to a larger truth that protecting one plant helps protect the habitats and ecosystems we all share.
+                </p>
+            </section>
+
+            <footer class="credits">
+                <p>DCART 484: Inclusive and Accessible Design Studio</p>
+                <p>Katherine D’Amata, Gabrielle Michaud, and Daisy Nana Agyiriba Dadson</p>
+            </footer>
+        </main>
     </body>
 </html>
